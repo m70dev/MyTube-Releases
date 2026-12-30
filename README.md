@@ -7,7 +7,7 @@
 **Made by Mohammed Aref alshamsani | تطوير محمد عارف الشمساني**
 
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-E10F1C?style=flat-square&logo=android&logoColor=white)](https://github.com/m70dev/MyTube-Releases)
-[![Version](https://img.shields.io/badge/Version-1.0.0-111111?style=flat-square)](https://github.com/m70dev/MyTube-Releases/releases)
+[![Version](https://img.shields.io/badge/Version-1.0.2-111111?style=flat-square)](https://github.com/m70dev/MyTube-Releases/releases)
 [![Languages](https://img.shields.io/badge/Languages-English%20%7C%20العربية%20%7C%20Русский-E10F1C?style=flat-square)](#arabic-description)
 
 [English](#english-description) • [العربية](#arabic-description) • [Downloads & Updates](https://github.com/m70dev/MyTube-Releases/releases) • [Contact & Bug Reports](#contact--bug-reports)
@@ -128,4 +128,9 @@
 | Platform | Handle / Link |
 | :--- | :--- |
 | **Telegram** | [@m4_dev](https://t.me/m4_dev) |
+| **WhatsApp** | [+967780011440](https://wa.me/967780011440) |
+| **Facebook** | [m7dev](https://facebook.com/m7dev) |
+| **Instagram** | [@m7_dev](https://instagram.com/m7_dev) |
 | **Updates & Releases** | [github.com/m70dev/MyTube-Releases](https://github.com/m70dev/MyTube-Releases/releases) |
+
+> To report a bug or issue directly from inside the app, open **Profile → Settings → About → Report a bug or issue** (**الملف الشخصي ← الإعدادات ← حول ← للإبلاغ عن مشكلة أو خطأ في التطبيق**).
