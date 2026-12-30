@@ -128,9 +128,4 @@
 | Platform | Handle / Link |
 | :--- | :--- |
 | **Telegram** | [@m4_dev](https://t.me/m4_dev) |
-| **WhatsApp** | [+967780011440](https://wa.me/967780011440) |
-| **Facebook** | [m7dev](https://facebook.com/m7dev) |
-| **Instagram** | [@m7_dev](https://instagram.com/m7_dev) |
 | **Updates & Releases** | [github.com/m70dev/MyTube-Releases](https://github.com/m70dev/MyTube-Releases/releases) |
-
-> To report a bug or issue directly from inside the app, open **Profile → Settings → About → Report a bug or issue** (**الملف الشخصي ← الإعدادات ← حول ← للإبلاغ عن مشكلة أو خطأ في التطبيق**).
